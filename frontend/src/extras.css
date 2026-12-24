@@ -1,0 +1,18 @@
+.card { background-image: radial-gradient(420px circle at var(--x, -500px) var(--y, -500px), rgba(59,130,246,.13), transparent 70%); }
+.credential-text { font-size: 1.25rem; word-break: break-all; }
+.c-num { color: var(--accent); } .c-sym { color: var(--warning); }
+.segments { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: .5rem 0 1rem; }
+.segments i { height: 8px; border-radius: 4px; background: var(--card-alt); transition: background .25s; }
+.presets { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.presets button { flex: 1; padding: .45rem; border: 1px solid var(--border); border-radius: 8px; background: none; color: var(--text); cursor: pointer; transition: transform .15s; }
+.presets button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.presets button:active { transform: scale(.96); }
+.history { margin-top: 1.5rem; }
+.history-head { display: flex; gap: .5rem; align-items: center; }
+.history h2 { margin: 0 auto 0 0; font-size: 1.05rem; }
+.history p, .hint { color: var(--muted); font-size: .8rem; }
+.history ul { list-style: none; padding: 0; margin: 0; }
+.history li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .4rem 0; border-top: 1px solid var(--border); animation: fadeInAlert .3s; }
+.history code { overflow-wrap: anywhere; min-width: 0; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .bg-canvas, .ambient-orb { display: none; } *, *::after { animation: none !important; transition: none !important; } }

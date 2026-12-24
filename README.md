@@ -1,39 +1,30 @@
-# 🔐 Password Generator & Strength Checker (GUI)
+# KeyGuard — Cryptographic Password & Breach Audit Engine
 
-## 🚀 Overview
+A full-stack credential security and audit web application built with **FastAPI** and **React**.
 
-A simple Python GUI application that allows users to:
+## Key Features
+- **CSPRNG Password Generator (`secrets`)**: Hardware-backed cryptographic randomness with customizable length, character sets, and ambiguous character filtering (`0, O, I, l, 1`).
+- **Diceware Passphrase Generator**: Generates memorable, high-entropy multi-word passphrases with custom separators and optional number/capitalization enhancements.
+- **Shannon Entropy & `zxcvbn` Strength Engine**: Calculates bit entropy, detects dictionary words or keyboard patterns, and estimates offline/online brute-force crack times.
+- **Zero-Knowledge Breach Audit (`k-Anonymity`)**: Uses SHA-1 prefix matching against the Have I Been Pwned (HIBP) Pwned Passwords API without transmitting plaintext passwords.
+- **Full-Screen Animated Cyber UI**: Full-viewport fluid layout with an interactive HTML5 node-network canvas, ambient orbs, cyber-decrypt text scramble animations, dark/light theme toggle, and a 30-second auto-clearing clipboard copy button.
 
-* Check password strength
-* Generate strong random passwords
+## Quick Start (Windows `cmd`)
 
-Built using Tkinter.
+### 1. Start the FastAPI Backend
+```cmd
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
 
----
+### 2. Start the React Frontend (in a new terminal)
+```cmd
+cd frontend
+npm install
+npm run dev
+```
 
-##  Features
-
-* Password strength checker (Weak / Medium / Strong)
-* Random secure password generator
-* Simple and clean GUI interface
-
----
-
-## 🛠️ Tech Stack
-
-* Python
-* Tkinter
-
----
-
-## 💡 Future Improvements
-
-* Add password length input
-* Improve UI design
-* Add copy-to-clipboard feature
-
----
-
-## 👩‍💻 Author
-Jahnvi Srivastava
-
+Open `http://localhost:5173` in your browser.
