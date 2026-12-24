@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import { PRESETS, Chars, Meter, History, useShortcuts, spotlight } from "./extras.jsx";
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
+const API_BASE = (import.meta.env.VITE_API_URL || "http://localhost:8000").replace(/\/(api)?\/*$/, "") + "/api";
 const SCORE_COLORS = ["#ef4444", "#f97316", "#f59e0b", "#3b82f6", "#10b981"];
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*";
 
